@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Title</title>
+    <meta name="description" content="Website description">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.ico">
+     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+
+
+
+
+
+
+<body>
+
+
+   <header class="sticky-nav">
+    <div class="nav-container">
+        <div class="nav-brand">
+            <a href="#">
+                <img src="logo.png" alt="Company Logo" class="nav-logo">
+            </a>
+        </div>
+        
+        <nav class="main-nav">
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">Service</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">Pages</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">Team</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+
+
+<section class="vintage-hero">
+   <div class="container">
+     <div class="row align-items-center">
+       <div class="col-md-6">
+         <div class="hero-image-wrapper">
+           <img class="hero-image" src="img/banner/hero-banner.jpg" alt="Vintage Lifestyle">
+           <div class="image-overlay"></div>
+         </div>
+       </div>
+       <div class="col-md-6">
+         <div class="hero-content">
+           <div class="slogan">
+             <h1 class="slogan-line-1">TRUST</h1>
+             <h1 class="slogan-line-2">THE</h1>
+             <h1 class="slogan-line-3">PROCESS</h1>
+           </div>
+           <p class="subtitle">VINTAGE LIFESTYLE STUDIOS</p>
+           <div class="red-accent-line"></div>
+         </div>
+       </div>
+     </div>
+   </div>
+</section>
+
+
+<section>
+
+
+
+
+
+
+
+
+<section class="grooming-section">
+  <div class="centered-content scroll-animate">
+    <h2>Gentlemen's Grooming</h2>
+    <div class="service-grid" id="serviceGrid">
+      <button class="service-btn">Haircut</button>
+      <button class="service-btn">Beard Trim</button>
+      <button class="service-btn">Hot Towel Shave</button>
+      <button class="service-btn hidden">Facial</button>
+      <button class="service-btn hidden">Hair Wash</button>
+      <button class="service-btn hidden">Head Massage</button>
+    </div>
+    <button class="see-more-btn" onclick="showMore('serviceGrid')">See More</button>
+    <button class="black-action-btn" onclick="addRandomService()">Add Random Service</button>
+  </div>
+
+  <hr class="divider" />
+
+  <div class="centered-content scroll-animate">
+    <h2>Classic Menu</h2>
+    <div class="price-grid" id="priceGrid">
+      <div class="price-item">Traditional Haircut - R90</div>
+      <div class="price-item">Beard Trim - R70</div>
+      <div class="price-item">Facial - R110</div>
+      <div class="price-item hidden">Scalp Massage - R75</div>
+      <div class="price-item hidden">Neck Shave - R40</div>
+      <div class="price-item hidden">Steam Mask - R65</div>
+    </div>
+    <button class="see-more-btn" onclick="showMore('priceGrid')">See More</button>
+    <button class="black-action-btn" onclick="addRandomPrice()">Add Random Price</button>
+  </div>
+</section>
+
+
+
+
+
+
+
+<
+
+
+
+
+
+<section class="booking-section scroll-animate">
+  <div class="booking-container">
+    <h2>Book Your Experience</h2>
+
+    <div class="booking-grid">
+      <div class="booking-block large">
+        <span class="booking-icon">📍</span>
+        In-Store Appointment
+      </div>
+      <div class="booking-block medium">
+        <span class="booking-icon">🏠</span>
+        House Call
+      </div>
+      <div class="booking-block small">
+        <span class="booking-icon">💍</span>
+        Weddings / Parties
+      </div>
+      <div class="booking-block medium">
+        <span class="booking-icon">🎤</span>
+        Pop-Up / Concert
+      </div>
+      <div class="booking-block large">
+        <span class="booking-icon">⚠️</span>
+        Emergency Booking
+      </div>
+      <div class="booking-block small">
+        <span class="booking-icon">✨</span>
+        
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+<section class="about-section scroll-animate">
+  <div class="about-container">
+    <h2>About Us</h2>
+    <p class="about-article">
+      Welcome to District 6 Grooming Lounge — where tradition meets trend. Born from the rich culture of South African barbershops and the modern flair of fashion-forward grooming, we provide men with a place to refresh, relax, and refine. Whether you're prepping for a big meeting or your big day, our expertly trained stylists and barbers have you covered.
+    </p>
+    <p class="about-article">
+      Our philosophy is simple: personal care is power. That's why we blend heritage cuts with luxurious treatments in a bold environment. From skin fades to beard shaping, our services are curated for kings. With locations across Johannesburg and Pretoria, you're never far from excellence.
+    </p>
+
+    <div class="social-icons">
+      <a href="#"><img src="assets/icons/facebook.svg" alt="Facebook"></a>
+      <a href="#"><img src="assets/icons/instagram.svg" alt="Instagram"></a>
+      <a href="#"><img src="assets/icons/twitter.svg" alt="Twitter"></a>
+      <a href="#"><img src="assets/icons/tiktok.svg" alt="TikTok"></a>
+    </div>
+  </div>
+
+  <div class="map-container">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d114699.03000412672!2d28.01202615226158!3d-26.204102811567492!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e950be85eecf30b%3A0xaaf6e3cbeea5d1c0!2sJohannesburg%2C%20South%20Africa!5e0!3m2!1sen!2sza!4v1690551948013!5m2!1sen!2sza"
+      width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <h3>About District 6 Grooming</h3>
+      <p>
+        District 6 Grooming Lounge is dedicated to delivering top-tier grooming services with a blend of tradition and style. Join us to experience luxury grooming tailored just for you.
+      </p>
+    </div>
+
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Bookings</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h3>Contact Us</h3>
+      <p>Email: info@district6grooming.co.za</p>
+      <p>Phone: +27 11 123 4567</p>
+      <p>Address: 123 Main St, Johannesburg, South Africa</p>
+    </div>
+
+    <div class="footer-join">
+      <h3>Join Our Team</h3>
+      <p>Passionate about grooming? We're hiring stylists, barbers, and staff. <br> Apply today and grow with us!</p>
+      <a href="#" class="join-btn">Apply Now</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 District 6 Grooming Lounge. All Rights Reserved.</p>
+    <div class="social-icons">
+      <a href="#"><img src="assets/icons/facebook.svg" alt="Facebook"></a>
+      <a href="#"><img src="assets/icons/instagram.svg" alt="Instagram"></a>
+      <a href="#"><img src="assets/icons/twitter.svg" alt="Twitter"></a>
+    </div>
+  </div>
+</footer>
+
+
+
+
+
+
+
+<script>
+  // Combined Intersection Observer for all scroll animations
+  const scrollElements = document.querySelectorAll('.scroll-animate, .service-btn, .price-item, .booking-block, .about-article');
+
+  const observer = new IntersectionObserver((entries, observer) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('scroll-in');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.2 });
+
+  scrollElements.forEach(el => observer.observe(el));
+
+
+  // Show More functionality for services and prices
+  function showMore(id) {
+    const container = document.getElementById(id);
+    const hidden = container.querySelectorAll('.hidden');
+    hidden.forEach(el => el.classList.remove('hidden'));
+  }
+
+  // Add Random Service button handler
+  function addRandomService() {
+    const newService = document.createElement('button');
+    newService.className = 'service-btn scroll-in';
+    newService.innerText = 'Random Service ' + Math.floor(Math.random() * 100);
+    document.getElementById('serviceGrid').appendChild(newService);
+    observer.observe(newService); // observe new element for animation
+  }
+
+  // Add Random Price button handler
+  function addRandomPrice() {
+    const newPrice = document.createElement('div');
+    newPrice.className = 'price-item scroll-in';
+    newPrice.innerText = 'Random Item - R' + Math.floor(Math.random() * 200);
+    document.getElementById('priceGrid').appendChild(newPrice);
+    observer.observe(newPrice); // observe new element for animation
+  }
+</script>
+
+
+
+
+
+   
+    
+</body>
+</html>
